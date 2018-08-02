@@ -6,7 +6,7 @@ I am streaming creating and experimenting with home labs on Twitch and YouTube. 
 ## URLs & Social Media ## 
 
 <table>
-<tr> <td> Twitch Channel </td> <td> <a>https://twitch.tv/RobbieRigel/ </a> </td></tr>
+<tr> <td> Twitch Channel </td> <td> <a href=https://twitch.tv/RobbieRigel/> https://twitch.tv/RobbieRigel/  </a> </td></tr>
 <tr> <td> Twitter </td> <td> @DontPanicRob </td></tr>
 </table>
 
