@@ -3,10 +3,11 @@ Welcome to the Home Lab Stream wiki!
 # What is this? # 
 I am streaming creating and experimenting with home labs on Twitch and YouTube. I am going to use this Wiki to create notes of some of the things we learn along the way.  Feel free contribute to this as well. 
 
-## URLs & Social Media## 
-`
+## URLs & Social Media ## 
+
 <table>
-<tr> <td> Twitch Channel </td> <td> https://twitch.tv/RobbieRigel/ </td></tr>
+<tr> <td> Twitch Channel </td> <td> <a>https://twitch.tv/RobbieRigel/ </a> </td></tr>
 <tr> <td> Twitter </td> <td> @DontPanicRob </td></tr>
-`
+</table>
+
 
