@@ -1,8 +1,9 @@
 Welcome to the Home Lab Stream wiki!
 
 # What is this? # 
-I am streaming creating and experimenting with home labs on Twitch and YouTube. I am going to use this Wiki to create notes of some of the things we learn along the way.  Feel free contribute to this as well. 
+I am streaming creating and experimenting with home labs on Twitch and YouTube. I am going to use this Wiki to create notes of some of the things we learn along the way.  Any script I write will be stored on this repo.  
 
+If you've feel I've missed something please let me know. 
 ## URLs & Social Media ## 
 
 <table>
